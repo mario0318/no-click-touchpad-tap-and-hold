@@ -23,6 +23,30 @@ around the pointer to show that a drag has started. Move your fingers to select 
 or move a window, and lift them to let go. Two-finger scrolling is paused while a drag
 is on, so the window under the pointer doesn't scroll, and comes back when it ends.
 
+To scroll while dragging, hold the item still just inside the top or bottom edge of
+the list or page. File Explorer and browsers then scroll on their own.
+
+A drag that starts on text selects whole words, so a word is never cut in half.
+The selection stays when you lift your fingers: hold two fingers on it again to
+drag it somewhere.
+Start on anything else (a file, a window, a picture) and it drags as usual.
+
+The mod only knows about text it selected itself. A hold on text you selected
+another way (keyboard, mouse, a double-tap) starts a new word selection instead of
+picking it up. Turn off "Select whole words" if you'd rather drag those.
+
+If you use Mouse Without Borders or a similar tool, turn on "Stay off the screen
+edges", so a drag doesn't carry the pointer over to another PC. It's off by default
+because it gets in the way of snapping windows to the screen edges and of an
+auto-hidden taskbar. It doesn't cover the moment after you lift your fingers, when
+one finger moves the pointer.
+
+To copy instead of move, tap a third finger on the touchpad while dragging. The ring
+turns orange, and dropping the item copies it, like holding Ctrl. Tap again to go
+back to moving. If Windows' three-finger tap (Settings > Bluetooth & devices >
+Touchpad > Three-finger gestures) is set to something, it may run as well, so set it
+to "Nothing" to use this.
+
 To scroll, move two fingers straight away instead of holding them still first.
 Pinching or rotating two fingers won't start a drag.
 
